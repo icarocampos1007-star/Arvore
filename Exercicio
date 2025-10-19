@@ -1,0 +1,31 @@
+1) 3º elemento do percurso EM-ORDEM (In-Order)
+
+EM-ORDEM: Esquerda → Raiz → Direita
+
+Percurso completo: 6, 7, 11, 9, 2, 5, 5, 4
+
+3º elemento: 11
+
+2) 5º elemento do percurso PÓS-ORDEM (Post-Order)
+
+PÓS-ORDEM: Esquerda → Direita → Raiz
+
+Percurso completo: 6, 11, 9, 7, 5, 5, 4, 2
+
+5º elemento: 5 (o primeiro 5)
+
+3) 1º elemento do percurso PRÉ-ORDEM (Pre-Order)
+
+PRÉ-ORDEM: Raiz → Esquerda → Direita
+
+Percurso completo: 2, 7, 6, 9, 11, 5, 4, 5
+
+1º elemento: 2
+
+4) Soma do 6º e 7º elemento do percurso PRÉ-ORDEM
+
+PRÉ-ORDEM: 2, 7, 6, 9, 11, 5, 4, 5
+
+· 6º elemento: 5
+· 7º elemento: 4
+· Soma: 5 + 4 = 9
